@@ -1,0 +1,13 @@
+[
+  {
+    "id": "r1",
+    "effect": "allow",
+    "subject": {"type": "recommender"},
+    "resource": {"category": "browsing_history"},
+    "action": "read",
+    "env": {
+      "days": ["Mon", "Tue", "Wed", "Thu", "Fri"],
+      "hours": ["09:00", "17:00"]
+    }
+  }
+]

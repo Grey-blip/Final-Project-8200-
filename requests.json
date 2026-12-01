@@ -1,0 +1,20 @@
+{
+  "Q1: recommender, Tue 10:00": {
+    "subject": {"name": "recs_engine", "type": "recommender"},
+    "resource": {"category": "browsing_history"},
+    "action": "read",
+    "env": {"day": "Tue", "time": "10:00"}
+  },
+  "Q2: recommender, Tue 23:00": {
+    "subject": {"name": "recs_engine", "type": "recommender"},
+    "resource": {"category": "browsing_history"},
+    "action": "read",
+    "env": {"day": "Tue", "time": "23:00"}
+  },
+  "Q3: recommender, no time given": {
+    "subject": {"name": "recs_engine", "type": "recommender"},
+    "resource": {"category": "browsing_history"},
+    "action": "read",
+    "env": {"day": "Tue"}
+  }
+}
